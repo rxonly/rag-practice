@@ -58,7 +58,7 @@ docker ps
 
 Вывод `docker ps` и результат поиска: 
 
-![docker ps](screenshots/docker-ps.png)
+![docker ps](screenshots/docker-ps.jpg)
 
 
 ## 5. Описание пути данных
